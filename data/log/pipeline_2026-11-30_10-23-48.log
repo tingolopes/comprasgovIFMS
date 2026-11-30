@@ -1,0 +1,25 @@
+10:23:48 | INFO     | ============================================================
+10:23:48 | INFO     | 📄 EXTRAINDO CONTRATOS...
+10:23:48 | INFO     | UASGs       : 11
+10:23:48 | INFO     | Validade    : 1 dia(s)
+10:23:48 | INFO     | 🚀 INICIANDO EXTRAÇÃO DE CONTRATOS | WORKERS: 5 | TOTAL: 11
+10:23:50 | INFO     | [10:23:50] ✅ DONE | AQ | 67 contratos | 1/11 (9.1%) | Falhas: 0
+10:23:51 | INFO     | [10:23:51] ✅ DONE | CX | 137 contratos | 2/11 (18.2%) | Falhas: 0
+10:23:51 | INFO     | [10:23:51] ✅ DONE | CB | 147 contratos | 3/11 (27.3%) | Falhas: 0
+10:23:52 | INFO     | [10:23:52] ✅ DONE | DR | 88 contratos | 4/11 (36.4%) | Falhas: 0
+10:23:53 | INFO     | [10:23:53] ✅ DONE | JD | 104 contratos | 5/11 (45.5%) | Falhas: 0
+10:23:53 | INFO     | [10:23:53] ✅ DONE | CG | 172 contratos | 6/11 (54.5%) | Falhas: 0
+10:23:54 | INFO     | [10:23:54] ✅ DONE | NA | 123 contratos | 7/11 (63.6%) | Falhas: 0
+10:23:54 | INFO     | [10:23:54] ✅ DONE | NV | 114 contratos | 8/11 (72.7%) | Falhas: 0
+10:23:56 | INFO     | [10:23:56] ✅ DONE | PP | 113 contratos | 9/11 (81.8%) | Falhas: 0
+10:23:59 | INFO     | [10:23:59] ✅ DONE | TL | 174 contratos | 10/11 (90.9%) | Falhas: 0
+10:24:02 | INFO     | [10:24:02] ✅ DONE | RT | 599 contratos | 11/11 (100.0%) | Falhas: 0
+10:24:02 | INFO     | ✅ FIM | Falhas: 0 | SKIPs: 0
+10:24:02 | INFO     | ============================================================
+10:24:02 | INFO     | 📤 GERANDO contratos.csv...
+10:24:02 | INFO     | 📂 11 arquivo(s) de contratos encontrado(s). Processando...
+10:24:02 | INFO     | ✅ CSV gerado: data\contratos.csv
+10:24:02 | INFO     | Contratos    : 1838
+10:24:02 | INFO     | Prorrogáveis : 458
+10:24:02 | INFO     | Colunas      : 21
+10:24:02 | INFO     | ============================================================
