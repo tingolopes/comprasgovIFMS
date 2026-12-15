@@ -1,0 +1,30 @@
+09:54:48 | INFO     | ============================================================
+09:54:48 | INFO     | 📄 EXTRAINDO CONTRATOS...
+09:54:48 | INFO     | UASGs       : 11
+09:54:48 | INFO     | Validade    : 1 dia(s)
+09:54:48 | INFO     | 🔌 API principal de contratos desligada até 16/12/2026 09:48 (3 falhas consecutivas (último status: ERRO_404)).
+09:54:48 | INFO     | Consultando apenas a API de dados abertos (caches válidos da API principal continuam sendo usados).
+09:54:48 | INFO     | [09:54:48] ⛔ PULADO | AQ | API principal desligada | 1/11 (9.1%) | Falhas: 0
+09:54:48 | INFO     | [09:54:48] ⛔ PULADO | RT | API principal desligada | 2/11 (18.2%) | Falhas: 0
+09:54:48 | INFO     | [09:54:48] ⛔ PULADO | CB | API principal desligada | 3/11 (27.3%) | Falhas: 0
+09:54:48 | INFO     | [09:54:48] ⛔ PULADO | CX | API principal desligada | 4/11 (36.4%) | Falhas: 0
+09:54:48 | INFO     | [09:54:48] ⛔ PULADO | CG | API principal desligada | 5/11 (45.5%) | Falhas: 0
+09:54:48 | INFO     | [09:54:48] ⛔ PULADO | DR | API principal desligada | 6/11 (54.5%) | Falhas: 0
+09:54:48 | INFO     | [09:54:48] ⛔ PULADO | NV | API principal desligada | 7/11 (63.6%) | Falhas: 0
+09:54:48 | INFO     | [09:54:48] ⛔ PULADO | JD | API principal desligada | 8/11 (72.7%) | Falhas: 0
+09:54:48 | INFO     | [09:54:48] ⛔ PULADO | NA | API principal desligada | 9/11 (81.8%) | Falhas: 0
+09:54:48 | INFO     | [09:54:48] ⛔ PULADO | PP | API principal desligada | 10/11 (90.9%) | Falhas: 0
+09:54:48 | INFO     | [09:54:48] ⛔ PULADO | TL | API principal desligada | 11/11 (100.0%) | Falhas: 0
+09:54:48 | INFO     | API principal → DONE: 0 | SKIP: 0 | FALHA: 0 | PULADO: 11
+09:54:48 | INFO     | 🛟 FALLBACK DADOS ABERTOS | 11 UASG(s) sem dados da API principal | Anos: 2013–2027 | Órgão: 26415
+09:54:48 | INFO     | ✅ FIM | Fallback → DONE: 0 | SKIP: 15 | Falhas: 0
+09:54:48 | INFO     | ============================================================
+09:54:48 | INFO     | 📤 GERANDO contratos.csv...
+09:54:48 | INFO     | 📂 11 arquivo(s) de contratos encontrado(s). Processando...
+09:54:48 | INFO     | 📂 15 arquivo(s) de dados abertos encontrado(s). Processando...
+09:54:49 | INFO     | ✅ CSV gerado: data\contratos.csv
+09:54:49 | INFO     | Contratos    : 2057
+09:54:49 | INFO     | Prorrogáveis : 458
+09:54:49 | INFO     | Colunas      : 22
+09:54:49 | INFO     | Dados abertos: 2030 lidos | 1811 casados (1811 atualizados) | 219 novos | 0 ignorados (API principal mais recente)
+09:54:49 | INFO     | ============================================================

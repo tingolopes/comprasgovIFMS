@@ -120,12 +120,28 @@ CONFIG_ATAS = {
 # ---------------------------------------------------------------------------
 # CONTRATOS (contratos.comprasnet.gov.br)
 # API diferente da dadosabertos — retorna listas diretas sem paginação.
+#
+# Fallback: dadosabertos.compras.gov.br/modulo-contratos/1_consultarContratos
+# Usado quando a API principal falha. Após N falhas consecutivas a API
+# principal é "desligada" (disjuntor) e só a de dados abertos é consultada
+# até o fim da pausa (PIPELINE_CONFIG["horas_pausa_api_contratos"]).
+# A API de dados abertos limita o filtro de vigência a 365 dias → 1 consulta
+# por ano de vigência inicial, para o órgão inteiro (todas as UGs).
 # ---------------------------------------------------------------------------
 CONFIG_CONTRATOS = {
     "base_url":                  "https://contratos.comprasnet.gov.br/api",
     "pasta_cache":               "temp/contratos",
     "pasta_cache_responsaveis":  "temp/contratos_responsaveis",
     "uasgs":                     UASGS,
+
+    # Fallback — API de dados abertos
+    "base_url_dadosabertos":     BASE_URL,
+    "path_dadosabertos":         "/modulo-contratos/1_consultarContratos",
+    "codigo_orgao":              "26415",   # IFMS
+    "pasta_cache_dadosabertos":  "temp/contratos_dadosabertos",
+    "anos_dadosabertos":         list(range(2013, datetime.now().year + 2)),
+    # Estado do disjuntor (fora do padrão contratos_*.json de propósito)
+    "arquivo_estado_api":        "temp/contratos/_estado_api_contratos.json",
 }
 
 # ---------------------------------------------------------------------------
@@ -201,6 +217,12 @@ PIPELINE_CONFIG = {
     # Cache: contratos e responsáveis — dados que mudam com aditivos/rescisões
     "dias_validade_cache_contratos":      1,
     "dias_validade_cache_responsaveis":   1,
+
+    # Disjuntor da API de contratos (contratos.comprasnet.gov.br)
+    # Após N falhas consecutivas, para de usar a API principal e usa só a
+    # de dados abertos. A API principal volta a ser testada após a pausa.
+    "limite_falhas_consecutivas_contratos": 3,
+    "horas_pausa_api_contratos":            24,
 
     # Log: a cada N skips imprime resumo (evita flood no terminal)
     "log_intervalo_skip":  50,
